@@ -2,9 +2,9 @@
 
 AVI to MP3 Converter makes an MP3 audio file from the soundtrack of a local AVI video. Use the Audio Extractor Chrome extension for saved camera clips, older recordings, or video files whose sound you want to review separately.
 
-Download: https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github
+Download: [https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=avi-to-mp3-converter&utm_content=text)
 
-[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)
+[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=avi-to-mp3-converter&utm_content=text)
 
 ## Listening copies from an older video collection
 
@@ -34,4 +34,4 @@ For a long AVI interview, write down the beginning and end of the answer you nee
 
 Check the complete AVI file’s size before choosing an interview excerpt. The input limit is **128 MiB**, including footage outside the range. One video is processed locally at a time, with offline use available after installation. An MP3 exceeding **256 MiB** requires a shorter range or lower bitrate. Save the export before closing the workspace.
 
-**[Open Audio Extractor in the Chrome Web Store](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)**
+**[Open Audio Extractor in the Chrome Web Store](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=avi-to-mp3-converter&utm_content=text)**
